@@ -1,0 +1,6 @@
+{
+  "name": "Varad Salon",
+  "description": "Luxury hair, beauty, and grooming salon in Nirala Bazar, Chhatrapati Sambhajinagar with direct WhatsApp appointment requests.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
